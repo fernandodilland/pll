@@ -1,0 +1,24 @@
+[package]
+name = "pll"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Finds the dividers of a microcontroller's PLL at compile time, with exact arithmetic"
+authors = ["Fernando Dilland"]
+license = "MIT"
+repository = "https://github.com/fernandodilland/pll"
+documentation = "https://docs.rs/pll"
+readme = "README.md"
+keywords = ["pll", "clock", "divider", "embedded", "const"]
+categories = ["embedded", "no-std", "no-std::no-alloc", "hardware-support"]
+exclude = [".github/", "docs/"]
+
+[dev-dependencies]
+proptest = "1"
+
+[lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }

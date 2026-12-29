@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: pll
+abstract: "Finds the dividers of a microcontroller's PLL at compile time, with exact arithmetic"
+type: software
+authors:
+  - given-names: Fernando
+    family-names: Dilland
+    website: https://fernandodilland.com
+repository-code: https://github.com/fernandodilland/pll
+license: MIT
+version: 1.0.0
+date-released: "2026-12-29"
